@@ -1,0 +1,185 @@
+.doubt-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.doubt-threads-panel {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.doubt-thread-btn {
+  width: 100%;
+  text-align: left;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-slate-200);
+  background: var(--color-white);
+  display: grid;
+  gap: 6px;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.doubt-thread-btn:hover {
+  border-color: rgba(37, 99, 235, 0.35);
+  background: var(--color-slate-50);
+}
+
+.doubt-thread-btn.active {
+  border-color: var(--color-blue-600);
+  background: var(--color-blue-50);
+}
+
+.doubt-chat-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 580px;
+  overflow: hidden;
+}
+
+.doubt-chat-header {
+  padding: 16px 22px;
+  border-bottom: 1px solid var(--color-slate-200);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.doubt-messages {
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  flex: 1;
+  max-height: 520px;
+  overflow-y: auto;
+  background: var(--color-slate-50);
+}
+
+.doubt-bubble-student {
+  align-self: flex-end;
+  max-width: min(560px, 90%);
+  background: var(--color-navy-900);
+  color: var(--color-white);
+  padding: 14px 16px;
+  border-radius: 16px 16px 4px 16px;
+  display: grid;
+  gap: 10px;
+  box-shadow: var(--shadow-sm);
+}
+
+.doubt-bubble-ai {
+  align-self: flex-start;
+  max-width: min(680px, 95%);
+  background: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  padding: 18px;
+  border-radius: 16px 16px 16px 4px;
+  display: grid;
+  gap: 12px;
+  box-shadow: var(--shadow-xs);
+}
+
+.doubt-step-card {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--color-slate-50);
+  border: 1px solid var(--color-slate-200);
+}
+
+.doubt-formula-box {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border-radius: var(--radius-xs);
+  background: var(--color-navy-900);
+  color: #e0e7ff;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  overflow-x: auto;
+}
+
+.doubt-code-box {
+  margin-top: 8px;
+  padding: 12px 14px;
+  border-radius: var(--radius-xs);
+  background: #060b1a;
+  color: #cbd5e1;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.55;
+  white-space: pre;
+  overflow-x: auto;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.doubt-thread-row {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+}
+
+.doubt-thread-delete {
+  border: 1px solid var(--color-slate-200);
+  background: var(--color-white);
+  border-radius: var(--radius-sm);
+  padding: 0 10px;
+  color: var(--color-slate-400);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.doubt-thread-delete:hover {
+  color: var(--color-rose-600);
+  border-color: rgba(225, 29, 72, 0.35);
+  background: var(--color-rose-50);
+}
+
+.doubt-composer {
+  padding: 16px 22px 20px;
+  border-top: 1px solid var(--color-slate-200);
+  background: var(--color-white);
+  display: grid;
+  gap: 12px;
+}
+
+.upload-dropzone {
+  border: 1.5px dashed var(--color-slate-300);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: var(--color-slate-50);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.upload-dropzone.dragging {
+  border-color: var(--color-blue-600);
+  background: var(--color-blue-50);
+}
+
+@media (max-width: 960px) {
+  .doubt-layout {
+    grid-template-columns: 1fr;
+  }
+  .doubt-chat-panel {
+    order: 1;
+  }
+  .doubt-threads-panel {
+    order: 2;
+  }
+  .doubt-messages {
+    max-height: 440px;
+  }
+}
+

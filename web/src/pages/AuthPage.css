@@ -1,0 +1,107 @@
+.auth-layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  background: var(--color-white);
+}
+
+.auth-showcase {
+  background: var(--gradient-navy-hero);
+  color: var(--color-white);
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.auth-showcase-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  backdrop-filter: blur(12px);
+}
+
+.auth-form-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 24px;
+  background: var(--color-slate-50);
+}
+
+.auth-form-card {
+  width: 100%;
+  max-width: 440px;
+  margin-inline: auto;
+  background: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-xl);
+  padding: 36px;
+  box-shadow: var(--shadow-md);
+}
+
+.password-input-wrap {
+  position: relative;
+}
+
+.password-toggle-btn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: var(--color-slate-500);
+  display: inline-flex;
+  padding: 4px;
+  border-radius: var(--radius-xs);
+}
+
+.password-toggle-btn:hover {
+  color: var(--color-navy-900);
+  background: var(--color-slate-100);
+}
+
+.strength-bars {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.strength-bar {
+  height: 4px;
+  border-radius: 99px;
+  background: var(--color-slate-200);
+  transition: background-color var(--transition-fast);
+}
+
+.auth-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+@media (max-width: 920px) {
+  .auth-layout {
+    grid-template-columns: 1fr;
+  }
+  .auth-showcase {
+    display: none;
+  }
+  .auth-form-panel {
+    padding: 28px 16px;
+  }
+  .auth-form-card {
+    padding: 28px 22px;
+  }
+}
+
+@media (max-width: 520px) {
+  .auth-two-col {
+    grid-template-columns: 1fr;
+  }
+}
+

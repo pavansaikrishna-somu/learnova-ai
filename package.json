@@ -1,0 +1,17 @@
+{
+  "name": "learnova-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Learnova AI — Smart Education Platform (Phase 1: Web Frontend)",
+  "scripts": {
+    "dev": "npm --prefix web run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build": "npm --prefix web run build",
+    "build:server": "npm --prefix server run build",
+    "preview": "npm --prefix web run preview",
+    "typecheck": "npm --prefix web run typecheck",
+    "typecheck:server": "npm --prefix server run typecheck",
+    "test:server": "npm --prefix server run test"
+  }
+}
+
